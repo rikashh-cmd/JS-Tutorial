@@ -1,3 +1,3 @@
-console.log("Hello World!");
-console.log("Welcome to JavaScript");
-console.log(100);
+Hello World!
+Welcome to JavaScript
+100
