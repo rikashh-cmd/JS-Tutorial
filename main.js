@@ -1,5 +1,8 @@
-function greet() {
-    console.log("Hello Rikas!");
-}
+let a = 20;
+let b = 10;
 
-greet();
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
+console.log(a % b);
