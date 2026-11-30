@@ -1,3 +1,6 @@
-function greet() {
-    console.log("Hello Rikas!");
-}
+let name = "Rikas";       // String
+let age = 22;             // Number
+let isStudent = true;     // Boolean
+let salary = null;        // Null
+
+console.log(typeof name);
