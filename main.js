@@ -1,4 +1,5 @@
-let score = 18;
-score = 157;
+let studentName = "Rikas";
+let age = 22;
 
-console.log(score); 
+console.log(studentName);
+console.log(age);
