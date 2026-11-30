@@ -1,8 +1,7 @@
-let name = "Rikas";       // String
-let age = 22;             // Number
-let isStudent = true;     // Boolean
-let salary = null;        // Null
+let age = 20;
 
-console.log(typeof name);
-console.log(typeof age);
-console.log(typeof isStudent);
+if (age >= 18) {
+    console.log("You are eligible");
+} else {
+    console.log("You are not eligible");
+}
